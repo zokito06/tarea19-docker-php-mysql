@@ -1,0 +1,5 @@
+Admin:
+miguel@gmail.com
+1234
+
+TODOS LOS USUARIOS TIENEN LA CONTRASEÑA 1234
